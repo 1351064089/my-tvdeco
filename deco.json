@@ -2,94 +2,94 @@
   "cache_time": 9200,
   "api_site": {
     "core_0": {
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "name": "⚡[76ms] 🎬 非凡影视",
-      "detail": "http://ffzy5.tv"
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "name": "⚡[101ms] 🚀 最大4K特线",
+      "detail": "https://api.zuidapi.com"
     },
     "core_1": {
       "api": "https://jszyapi.com/api.php/provide/vod",
-      "name": "⚡[104ms] 🎬 极速资源",
+      "name": "⚡[127ms] 🎬 极速资源",
       "detail": "https://jszyapi.com"
     },
     "core_2": {
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "name": "⚡[125ms] 🚀 最大4K特线",
-      "detail": "https://api.zuidapi.com"
-    },
-    "core_3": {
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "name": "⚡[142ms] 🎬 iKun资源",
-      "detail": "https://ikunzyapi.com"
-    },
-    "core_4": {
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "name": "⚡[149ms] 🎬 百度云资源",
-      "detail": "https://api.apibdzy.com"
-    },
-    "core_5": {
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "name": "⚡[184ms] 🎬 魔都资源",
-      "detail": "https://www.mdzyapi.com"
-    },
-    "core_6": {
       "api": "https://api.wujinapi.me/api.php/provide/vod",
-      "name": "⚡[193ms] 🎬 无尽资源",
+      "name": "⚡[179ms] 🎬 无尽资源",
       "detail": "https://api.wujinapi.me"
     },
-    "core_7": {
+    "core_3": {
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "name": "⚡[180ms] 🎬 非凡影视",
+      "detail": "http://ffzy5.tv"
+    },
+    "core_4": {
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "⚡[225ms] 🎬 魔都资源",
+      "detail": "https://www.mdzyapi.com"
+    },
+    "core_5": {
       "api": "https://tyyszy.com/api.php/provide/vod",
-      "name": "⚡[219ms] 🎬 天涯资源",
+      "name": "⚡[232ms] 🎬 天涯资源",
       "detail": "https://tyyszy.com"
     },
-    "core_8": {
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "name": "⚡[301ms] 🎬 暴风资源",
-      "detail": "https://bfzyapi.com"
+    "core_6": {
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "name": "⚡[235ms] 🎬 百度云资源",
+      "detail": "https://api.apibdzy.com"
     },
-    "core_9": {
+    "core_7": {
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "name": "⚡[248ms] 🎬 iKun资源",
+      "detail": "https://ikunzyapi.com"
+    },
+    "core_8": {
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "name": "⚡[311ms] 🌸 樱花动漫专线",
+      "name": "⚡[252ms] 🌸 樱花动漫专线",
       "detail": "https://m3u8.apiyhzy.com"
     },
-    "core_10": {
-      "api": "https://wwzy.tv/api.php/provide/vod",
-      "name": "🎬 旺旺短剧",
-      "detail": "https://wwzy.tv"
-    },
-    "core_11": {
-      "api": "https://cjhwba.com/api.php/provide/vod",
-      "name": "🎬 华为吧资源",
-      "detail": "https://cjhwba.com"
-    },
-    "core_12": {
+    "core_9": {
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "name": "🎬 电影天堂资源",
+      "name": "⚡[486ms] 🎬 电影天堂资源",
       "detail": "http://caiji.dyttzyapi.com"
     },
-    "core_13": {
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "name": "⚡ 量子骨干加速",
-      "detail": "https://cj.lziapi.com"
-    },
-    "core_14": {
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
-      "name": "🎬 iqiyi资源",
-      "detail": "https://www.iqiyizyapi.com"
-    },
-    "core_15": {
+    "core_10": {
       "api": "https://360zy.com/api.php/provide/vod",
       "name": "🎬 360资源",
       "detail": "https://360zy.com"
     },
-    "core_16": {
-      "api": "https://wolongzyw.com/api.php/provide/vod",
-      "name": "🎬 卧龙资源",
-      "detail": "https://wolongzyw.com"
+    "core_11": {
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "name": "🎬 暴风资源",
+      "detail": "https://bfzyapi.com"
     },
-    "core_17": {
+    "core_12": {
+      "api": "https://cjhwba.com/api.php/provide/vod",
+      "name": "🎬 华为吧资源",
+      "detail": "https://cjhwba.com"
+    },
+    "core_13": {
+      "api": "https://wwzy.tv/api.php/provide/vod",
+      "name": "🎬 旺旺短剧",
+      "detail": "https://wwzy.tv"
+    },
+    "core_14": {
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "name": "⚡ 量子骨干加速",
+      "detail": "https://cj.lziapi.com"
+    },
+    "core_15": {
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
+      "name": "🎬 iqiyi资源",
+      "detail": "https://www.iqiyizyapi.com"
+    },
+    "core_16": {
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "name": "🎬 如意资源",
       "detail": "https://cj.rycjapi.com"
+    },
+    "core_17": {
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "name": "🎬 卧龙资源",
+      "detail": "https://wolongzyw.com"
     }
   },
   "custom_category": [
